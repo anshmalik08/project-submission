@@ -1,0 +1,112 @@
+[
+  {
+    "title": "Full Stack Web Development Bootcamp",
+    "subtitle": "Master frontend and backend development",
+    "description": "A complete bootcamp covering HTML, CSS, JavaScript, React, Node.js, databases, and deployment. Build real-world web applications from scratch.",
+    "difficulty": "INTERMEDIATE",
+    "learningObjectives": [
+      "Build responsive websites with HTML and CSS",
+      "Create interactive web applications with JavaScript",
+      "Develop modern frontends with React",
+      "Build RESTful APIs with Node.js and Express",
+      "Work with databases and authentication"
+    ],
+    "coverImageUrl": "https://example.com/images/fullstack-course.jpg",
+    "authorId": 1,
+    "topics": [
+      {
+        "title": "Frontend Fundamentals",
+        "description": "Learn the basics of HTML, CSS, and responsive design.",
+        "orderIndex": 1,
+        "subtopics": [
+          {
+            "title": "HTML Basics",
+            "content": "## HTML Basics\n\n- Semantic tags (`header`, `main`, `footer`)\n- Document structure (`<!doctype html>`, `<html>`, `<head>`, `<body>`)\n- Accessibility-friendly markup\n\n> Tip: Start by structuring your content **without** CSS. If your page reads well in a screen reader, you're doing it right.\n\n```html\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <title>My Page</title>\n  </head>\n  <body>\n    <header>Header content</header>\n    <main>Main body</main>\n    <footer>Footer</footer>\n  </body>\n</html>\n```",
+            "orderIndex": 1
+          },
+          {
+            "title": "CSS Styling",
+            "content": "## CSS Styling\n\nLearn selectors, box model, and layout.\n\n| Concept      | Description                     |\n|-------------|---------------------------------|\n| Box Model   | Content + padding + border + margin |\n| Flexbox     | One-dimensional layout system   |\n| Grid        | Two-dimensional layout system   |\n\n```css\n.container {\n  display: flex;\n  gap: 1rem;\n}\n```",
+            "orderIndex": 2
+          },
+          {
+            "title": "Responsive Design",
+            "content": "## Responsive Design\n\n- Mobile-first CSS\n- Media queries\n- Fluid typography and layouts\n\n```css\n@media (min-width: 768px) {\n  .sidebar {\n    display: block;\n  }\n}\n```",
+            "orderIndex": 3
+          }
+        ]
+      },
+      {
+        "title": "JavaScript Essentials",
+        "description": "Master JavaScript fundamentals and modern ES6+ features.",
+        "orderIndex": 2,
+        "subtopics": [
+          {
+            "title": "Variables and Data Types",
+            "content": "## Variables and Data Types\n\n```js\nconst name = \"Ansh\";\nlet age = 21;\nconst skills = [\"React\", \"Node.js\", \"Golang\"];\n```\n\nPrimitive types include `string`, `number`, `boolean`, `null`, `undefined`, and `symbol`.\n",
+            "orderIndex": 1
+          },
+          {
+            "title": "Functions and Scope",
+            "content": "## Functions and Scope\n\n```js\nfunction add(a, b) {\n  return a + b;\n}\n\nconst multiply = (a, b) => a * b;\n```\n\nBlock scope is created by `{}` in `let` and `const`.",
+            "orderIndex": 2
+          },
+          {
+            "title": "Async JavaScript",
+            "content": "## Async JavaScript\n\n```js\nasync function fetchData() {\n  const res = await fetch(\"/api/data\");\n  const json = await res.json();\n  return json;\n}\n```\n\nPromises, `async/await`, and the event loop are key concepts.",
+            "orderIndex": 3
+          }
+        ]
+      },
+      {
+        "title": "React Development",
+        "description": "Build modern web applications with React.",
+        "orderIndex": 3,
+        "subtopics": [
+          {
+            "title": "React Components",
+            "content": "## React Components\n\n- Functional components\n- JSX\n- Props and state\n\n```jsx\nfunction Hello({ name }) {\n  return <p>Hello, {name}!</p>;\n}\n```",
+            "orderIndex": 1
+          },
+          {
+            "title": "State Management",
+            "content": "## State Management\n\nUse `useState` and `useEffect` for local state and side effects.\n\n```jsx\nconst [count, setCount] = useState(0);\n```",
+            "orderIndex": 2
+          },
+          {
+            "title": "React Router",
+            "content": "## React Router\n\nClient-side routing lets you map URLs to components.\n\n```jsx\n<Routes>\n  <Route path=\"/\" element={<Home />} />\n  <Route path=\"/admin\" element={<Admin />} />\n</Routes>\n```",
+            "orderIndex": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Modern React & TypeScript",
+    "subtitle": "Type-safe frontends",
+    "description": "Learn how to build scalable React apps with TypeScript, hooks, and modern patterns.",
+    "difficulty": "ADVANCED",
+    "learningObjectives": [
+      "Configure React + TS projects",
+      "Use advanced React patterns",
+      "Improve DX with type inference"
+    ],
+    "coverImageUrl": "https://example.com/images/react-ts.jpg",
+    "authorId": 2,
+    "topics": [
+      {
+        "title": "TypeScript Basics for React",
+        "description": "Core TS syntax you need as a React dev.",
+        "orderIndex": 1,
+        "subtopics": [
+          {
+            "title": "Typing Props",
+            "content": "Learn how to type component props and default values in TypeScript (concepts only, even though this project uses JS).",
+            "orderIndex": 1
+          }
+        ]
+      }
+    ]
+  }
+]

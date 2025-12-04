@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Ansh Malik",
+    "email": "ansh.malik@example.com",
+    "role": "LEARNER",
+    "status": "ACTIVE"
+  },
+  {
+    "id": 2,
+    "name": "Vani Sharma",
+    "email": "vani.sharma@example.com",
+    "role": "INSTRUCTOR",
+    "status": "ACTIVE"
+  },
+  {
+    "id": 3,
+    "name": "Tushar Kapil",
+    "email": "tushar.kapil@example.com",
+    "role": "ADMIN",
+    "status": "ACTIVE"
+  },
+  {
+    "id": 4,
+    "name": "Test User",
+    "email": "test.user@example.com",
+    "role": "LEARNER",
+    "status": "INVITED"
+  }
+]
